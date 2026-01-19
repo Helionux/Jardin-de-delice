@@ -1,0 +1,113 @@
+.header{
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    transition: box-shadow .4s;
+    z-index: var(--z-fixed);
+    background-color: var(--first-color);
+}
+
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    height: var(--header-height);
+}
+
+.nav_logo{
+    display: flex;
+    align-items: center;
+}
+
+.nav_logo img{
+    border-radius: 100%;
+    width: 57px;
+    height: 57px;
+}
+
+.nav_logo span{
+    text-transform: capitalize;
+    font-size: var(--h1-font-size);
+    font-weight: var(--font-bold);
+    font-family: var(--title-font);
+    color: var(--second-color);
+    transition: color 0.4s ease;
+}
+
+.nav_logo span:hover{
+    color: var(--white-color);
+}
+
+.nav_list{
+    display: flex;
+    flex-direction: row;
+    column-gap: 4rem;
+}
+
+.nav_link{
+    text-transform: capitalize;
+    font-size: var(--h2-font-size);
+    font-weight: var(--font-semi-bold);
+    font-family: var(--title-font);
+    color: var(--second-color);
+    transition: color 0.5s ease;
+}
+
+.nav_link:hover{
+    color: var(--white-color);
+}
+
+.nav_list .btn{
+    color: var(--second-color);
+    padding: .5rem;
+    transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+.nav_list .btn:hover{
+    background-color: var(--second-color);
+    color: var(--first-color);
+}
+
+.nav_close,
+.nav_toggle{
+    display: none;
+    color: white;
+    width: 30px;
+    height: 30px;
+    font-size: 30px;
+    align-items: center;
+    text-align: center;
+}
+
+/* modification au scroll */
+.header.sticky{
+    background-color: var(--second-color);
+    transition: background-color .4s;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, .5);
+}
+
+.header.sticky .nav_link,
+.header.sticky .nav_logo span{
+    color: var(--white-color);
+}
+
+.header.sticky .nav_link:hover,
+.header.sticky .nav_logo span:hover{
+    color: var(--first-color);
+}
+
+.header.sticky .btn{
+    background-color: var(--second-color);
+    color: var(--first-color);
+}
+
+.header.sticky .active{
+    color: var(--black-color);
+}
+
+/* bouton = section */
+.nav_link.active{
+    color: var(--white-color);
+}
